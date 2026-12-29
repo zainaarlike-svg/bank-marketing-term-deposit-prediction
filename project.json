@@ -1,0 +1,43 @@
+{
+  "title": "Predicting Bank Customers' Subscription to Term Deposits Using Pre-Call Customer and Campaign Information",
+  "group": [
+    {
+      "name": "Muhammad Zain",
+      "reg_id": "581274",
+      "programme": "MS Statistics with Data Science",
+      "owns": [
+        "data and cleaning",
+        "Spark preprocessing pipeline"
+      ]
+    },
+    {
+      "name": "Mariam Imran",
+      "reg_id": "581253",
+      "programme": "MS Statistics with Data Science",
+      "owns": [
+        "exploratory data analysis",
+        "feature engineering"
+      ]
+    },
+    {
+      "name": "Shafia Bano",
+      "reg_id": "583540",
+      "programme": "MS Statistics with Data Science",
+      "owns": [
+        "machine-learning models",
+        "evaluation and model comparison"
+      ]
+    }
+  ],
+  "problem": "classification",
+  "target": "subscribed",
+  "id_column": "row_id",
+  "primary_metric": "f1_macro",
+  "dataset": {
+    "file": "data/bank-additional-full.csv",
+    "source": "https://archive.ics.uci.edu/dataset/222/bank+marketing",
+    "rows": 41188,
+    "features": 20
+  },
+  "entry_point": "run_all.py"
+}
